@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @media(max-width:600px){
+
+        }
+        *{
+            margin: 0;
+            
+        }
+        .hero{
+            height: 50vh;
+            background-image: radial-gradient(1px, gray, transparent);
+            background-size: 1rem 1rem;
+        }
+        .head{
+            position: fixed;
+            width: 100vw;
+            display: grid;
+            grid-template-columns: 3fr 2fr;
+            background-color: rgb(255, 0, 183);
+            /* gap: 60%; */
+            /* text-align: center; */
+            height: 10vh;
+        }
+        .name{
+            padding-left: 5vw;
+           /* justify-self: center; */
+           font-size: 2rem;
+           align-self: center;
+           color: rgb(251, 248, 250);
+           /* border: 2px solid bck; */
+           
+        }
+        .action{
+           color:aliceblue;
+           justify-self: end;
+           /* height: 50px; */
+           background-color: green;   
+           border-radius: 5px;
+           margin-right: 5vw;
+           border: 3px solid rgb(249, 244, 244);
+           
+           padding: 5px;
+           align-self: center;
+        }
+        .hero-heading{
+            position: relative;
+            top: 30vh;
+            font-size: 1.7rem;
+            color: rgb(231, 36, 189);
+            overflow: hidden;
+            border-right:3px solid rgb(231, 36, 189) ;
+            white-space: nowrap;
+            animation: typing 6s steps(11) 5s infinite, blink 0.6s step-end infinite;
+            
+        }
+        @keyframes typing{
+            from{
+                width: 0;
+
+            }
+            to{
+                width: 46ch;
+            }
+        }
+        @keyframes blink{
+            50%{
+                border-color: transparent;
+            }
+           
+        }
+
+       
+    </style>
+</head>
+<body>
+    <header>
+        
+        <div class="head">
+           <div class="name">Sradhha Beauty Parlour</div>
+           <div class="action">अभी बुक करें</div>
+        </div>
+    </header>
+    <div class="hero">
+        <div class="hero-heading">श्रद्धा ब्यूटी पार्लर – आपकी सुंदरता, हमारा विश्वास.....</div>
+    </div>
+</body>
+</html>

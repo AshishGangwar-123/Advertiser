@@ -1,0 +1,223 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="icon" href="logo.png" type="image/x-icon">
+   
+    <title>Choose</title>
+    <style>
+     @media(max-width: 767px) {
+    .babuji {
+        grid-template-columns: .4fr .5fr ;
+        padding: 0.3rem;
+        text-align: center;
+    }
+    .name {
+        font-size: 2.5rem;
+        grid-column: auto;
+        justify-self: start;
+        
+    }
+}
+     @media(max-width: 2024px) {
+    .babuji {
+        grid-template-columns: 60px 1fr ;
+        padding: 0.5rem 2%;
+    }
+
+    .name {
+        font-size: 2.5rem;
+    }
+        }
+      * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    cursor: url('cursor.png'), auto;
+    background-color: #eff1f5;
+    background-image: radial-gradient(#b3b6ba 1px, transparent 1px);
+    background-size: 2rem 2rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Header */
+.babuji {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+   
+    display: grid;
+    grid-template-columns: 80px 1fr ;
+    align-items: center;
+    gap: 2rem;
+    background-color: #303339;
+    z-index: 10;
+}
+
+.babuji img {
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+}
+
+.name {
+    color: rgb(180, 8, 180);
+    font-size: 2rem;
+    font-weight: 600;
+    justify-self: start;
+
+}
+
+
+
+.box, #box {
+    font-size: 1.2rem;
+}
+
+
+a{
+    text-decoration: none;
+    color: white;
+}
+.shopbutton:hover {
+    background-image: linear-gradient(rgb(180, 8, 180), rgb(231, 87, 231));
+    transform: scale(1.02);
+}
+.container1 {
+    margin-top: 250px;
+    display: flex;
+    flex-wrap: wrap;
+    /* grid-template-columns: repeat(3, 1fr); */
+    gap: 2.6rem;
+    justify-content: center;
+    align-items: center;
+    padding: 15%;
+}
+
+.boxes {
+    /* display: grid; */
+    margin-bottom: 5vh;
+    text-align: center;
+    background-color: rgb(210, 92, 210);
+    height: 320px;
+    width: 250px;
+    border-radius: 10px;
+    border: 3px solid rgb(245, 243, 245);
+    box-shadow: 0px 0px 15px 10px rgb(141, 48, 141);
+    /* align-items: center; */
+    transition: all 0.3s ease;
+}
+
+.boxes:hover {
+    background-image: linear-gradient(rgb(180, 8, 180), rgb(231, 87, 231));
+    transform: scale(1.03);
+}
+
+.boxhead {
+    color: rgb(240, 239, 239);
+    font-size: 28px;
+    margin-top: 1rem;
+}
+
+.boxbottom {
+    color: rgb(244, 239, 239);
+    font-size: 14px;
+    margin: 0.5rem 1rem;
+}
+
+.icon {
+    max-height: 60px;
+    margin: 1rem auto;
+    
+    border-radius: 50%;
+    background-color: rgb(223, 172, 240);
+    border: 2px solid rgb(234, 226, 226);
+}
+.greetingpagebutton{
+    display:flex ;
+    gap: 20px;
+    justify-content: center;
+}
+.cardGreetingPage1{
+    background-color: rgb(14, 171, 35);
+    border-radius: 5px;
+    height: 28px;
+     border: 2px solid white;
+    width: 55px;
+}
+.cardGreetingPage2{
+    background-color: rgb(81, 72, 255);
+    border-radius: 5px;
+    border: 2px solid white;
+    height: 28px;
+    width: 55px;
+}
+.cardGreetingPage1:hover{
+    
+    background-color: rgb(9, 207, 2);
+}
+.cardGreetingPage2:hover{
+    background-color: rgb(109, 133, 244);
+}
+
+        </style>
+    </head>
+ <header>
+        <div class="babuji">
+        <div class="img"><img src="Orange Simple Clean Smartphone Repair and Service Logo.gif" alt=""></div>
+        <div class="name">AdNest</div>
+        </div>
+ 
+    </header>
+    <div class="container1">
+     
+    <div class="boxes">
+        
+        <img class="icon" src="greeting page.png" alt="">
+        <div class="boxhead">Create Own Greeting Page</div>
+        <div class="boxbottom">Create Own Beautyful Diwali Greeting Page.</div>
+        <div class="boxbottom" style="color: yellow;"><b>Diwali Offer</b></div>
+        <pre style="color: rgb(9, 237, 20); font-size: 25px;"><b>₹</b> <s style="color: rgb(236, 17, 5); font-size: 30px;">100</s> <b>10</b></pre>
+         <div class="greetingpagebutton">
+            <div><button class="cardGreetingPage1"><a href="demo.html">Demo</a></button></div>
+            <div><button class="cardGreetingPage2"><a href="form.html">Create</a></button></div>
+        </div>
+   </div>
+     <a href="index.html">
+    <div class="boxes">
+       
+        <img class="icon" src="advertisement.png" alt="">
+        <div class="boxhead">Advertisement Pages</div>
+        <div class="boxbottom">Contact Us section integration, All On Demand Features integration,</div>
+         <div class="boxbottom" style="color: yellow;"><b>Diwali Offer</b></div>
+        <pre style="color: rgb(9, 237, 20); font-size: 25px;"><b>₹</b> <s style="color: rgb(236, 17, 5); font-size: 30px;">2000</s> <b>299</b></pre>
+         <div class="greetingpagebutton">
+            <div><button class="cardGreetingPage1"><a href="demo.html">Demo</a></button></div>
+            <div><button class="cardGreetingPage2"><a href="form.html">Create</a></button></div>
+        </div>
+    </div>
+   </a>
+   <a href="index.html">
+    <div class="boxes">
+         
+        <img class="icon" src="personal.png" alt="">
+        <div class="boxhead">Personal And Business Websites</div>
+        <div class="boxbottom">We provides already deployed sites with payment integration.</div>
+       
+    </div>
+     </a>
+</div>
+
+
+
+
+
+
+
+
+
+
